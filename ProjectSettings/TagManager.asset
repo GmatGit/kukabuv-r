@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - karton
+  - konyv
+  - cider
+  - palinka
+  - papirkuka
+  - mukuka
+  - feherkuka
+  - szineskuka
+  - playarea
+  - monyo
+  - cider2
+  - ogre
+  - kave
+  - story
+  - metropol
+  - cola
+  - tuz
+  - toth
+  - otos
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - Kez
+  - Interakt
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0

@@ -1,4 +1,0 @@
-repository "komplex game@galganmate10@cloud"
-  path "/"
-    br "/main"
-    co "/main"
